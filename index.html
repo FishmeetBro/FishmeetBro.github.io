@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruiyu Liu | Equity Research</title><meta name="description" content="Ruiyu Liu's technology equity research on semiconductor earnings, capital markets and industrial automation.">
+<link rel="stylesheet" href="style.css">
+</head><body id="top">
+<header><div class="wrap bar"><a class="brand" href="#top"><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path fill="#0a6659" d="M0 0h32v32H0z"/><path d="M7 25V7h6a5 5 0 0 1 0 10H7m6 0 5 8m3-18v17h6" fill="none" stroke="white" stroke-width="2"/></svg>Ruiyu Liu</a><nav><a href="#research">Research</a><a href="#model">Valuation model</a><a href="#about">About</a></nav></div></header>
+<main>
+<section class="hero wrap"><div class="copy"><div class="kicker">Equity research portfolio</div>
+<h1>Ruiyu Liu</h1><p class="sub">Semiconductors, AI infrastructure<br> &amp; industrial automation</p>
+<p class="intro">I study electronic engineering at the Chinese University of Hong Kong. My research looks at how new hardware turns into shipments, earnings and cash flow.</p>
+<a class="btn" href="#research">Explore research</a></div><div class="drawing"><img src="chip.svg" width="620" height="472" alt="Exploded technical drawing of a semiconductor package, silicon die and contact array"></div></section>
+<section class="wrap" id="research"><div class="sectionhead"><h2>Selected research</h2><span>December 2026</span></div>
+<article class="feature"><div><div class="tag">Equity research &nbsp; / &nbsp; 06809.HK</div><h3>Montage Technology: the growth hurdle</h3>
+<p>At 30× forward earnings, the share price implies 68.5% growth in interconnect revenue. My base case assumes 30%. What would DDR5 shipments need to show to close the gap?</p>
+<div class="links"><a class="doc" href="Montage-Equity-Research.pdf" target="_blank" rel="noopener">Read report <small>PDF · 7 pages</small></a><a class="doc sheet" href="#model">Explore valuation model</a></div></div>
+<figure><figcaption>FY2027 interconnect revenue growth</figcaption><div class="row"><span>Base case</span><b>30.0%</b></div><div class="track"><i style="width:37.5%"></i></div><div class="row"><span>Implied at 30× P/E</span><b>68.5%</b></div><div class="track alt"><i style="width:85.625%"></i></div><div class="hint">Based on the 11 Dec 2026 close of HK$166.80</div></figure></article>
+<div class="list">
+<article><div class="tag">Investment memo</div><div><h3>Montage Technology: keep on watch</h3><p>Three earnings scenarios show why even strong shipments may leave little upside if the valuation multiple falls.</p></div><a class="doc" href="Montage-Investment-Memo.pdf" target="_blank" rel="noopener" aria-label="Read investment memo PDF">Read memo <small>PDF</small></a></article>
+<article><div class="tag">Capital markets</div><div><h3>How Montage funded its R&amp;D pipeline</h3><p>A review of the H-share offering, the use of HK$7.93 billion in proceeds and the cost of dilution for shareholders.</p></div><a class="doc" href="Montage-H-Share-IPO.pdf" target="_blank" rel="noopener" aria-label="Read H-share IPO case PDF">Read case <small>PDF</small></a></article>
+<article><div class="tag">Industry note</div><div><h3>Which factory tasks justify automation?</h3><p>Observations from the Huachuang Securities strategy conference on OPT, SCANTECH and UBTECH, including a payback test for parcel sorting.</p></div><a class="doc" href="Industrial-Automation.pdf" target="_blank" rel="noopener" aria-label="Read industrial automation note PDF">Read note <small>PDF</small></a></article></div>
+</section>
+<section id="model"><div class="wrap model"><div><div class="tag">Montage Technology &nbsp; / &nbsp; FY2027</div><h2>Valuation model</h2><p>Change the forward P/E to see the implied price per H share. Choose an earnings case to compare different assumptions for chip sales and margins.</p>
+<a class="doc sheet" href="Montage-Scenarios.csv" download>Download scenarios <small>CSV</small></a></div>
+<div class="controls"><div class="tabs" role="group" aria-label="Earnings scenario"><button data-case="0" aria-pressed="false">Bear</button><button data-case="1" aria-pressed="true">Base</button><button data-case="2" aria-pressed="false">Bull</button></div>
+<div class="row values" aria-live="polite"><strong id="price">HK$128.48</strong><span id="delta">−23.0% vs. close</span></div><div class="row"><label for="pe">Forward P/E</label><output id="multiple" for="pe">30×</output></div>
+<input id="pe" type="range" min="15" max="45" step="1" value="30"><div class="row meta"><span id="eps">Core EPS · RMB 3.67</span><span>RMB 0.85653 / HK$</span></div>
+<p class="hint">Value = core EPS × forward P/E ÷ FX rate. Comparison uses the 11 Dec 2026 closing price. Each case resets the multiple.</p></div></div></section>
+<section class="wrap about" id="about"><h2>About me</h2><div><p>My background is in electronic information engineering at Fuzhou University, through its dual degree programme with Maynooth University. At CUHK, I work on digital chip design and machine learning.</p><p>I use that background to ask what a technical milestone means for customers. A faster chip still needs to qualify on a server platform. A factory robot has to save enough labor to cover its cost.</p><a href="https://github.com/FishmeetBro/low-precision-compute-ip" rel="noopener" target="_blank">Chip design projects on GitHub</a></div></section>
+</main><footer><div class="wrap"><span>© 2026 Ruiyu Liu</span><p>Student research based on public information and personal observations. Figures reflect the dates shown in each report. For discussion only. No investment advice.</p></div></footer>
+<script src="model.js"></script></body></html>
